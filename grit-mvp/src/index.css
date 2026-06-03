@@ -1,66 +1,63 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 :root {
-  --purple:       #534AB7;
-  --purple-dark:  #3C3489;
-  --purple-deep:  #26215C;
-  --purple-mid:   #7F77DD;
-  --purple-light: #EEEDFE;
-  --purple-100:   #CECBF6;
-  --teal:         #0F6E56;
-  --teal-mid:     #1D9E75;
-  --teal-light:   #E1F5EE;
-  --amber:        #BA7517;
-  --amber-light:  #FAEEDA;
-  --coral:        #D85A30;
-  --text:         #1a1826;
-  --text-muted:   #6B6880;
-  --border:       #E8E6F8;
-  --bg:           #F8F7FC;
-  --white:        #FFFFFF;
-  --success:      #1D9E75;
+  --bg:        #07050F;
+  --surf:      #100E1E;
+  --surf2:     #181530;
+  --surf3:     #1F1C38;
+  --accent:    #7F77DD;
+  --accent-br: #A39AF0;
+  --accent-dim:rgba(127,119,221,0.12);
+  --accent-glow:rgba(127,119,221,0.28);
+  --teal:      #00C896;
+  --teal-dim:  rgba(0,200,150,0.12);
+  --gold:      #F0A030;
+  --gold-dim:  rgba(240,160,48,0.12);
+  --gold-border:rgba(240,160,48,0.28);
+  --text:      #EDE9FF;
+  --text2:     #9490AA;
+  --text3:     #5C5878;
+  --border:    rgba(127,119,221,0.18);
+  --border2:   rgba(127,119,221,0.32);
+  --sans:      'Space Grotesk', -apple-system, sans-serif;
+  --mono:      'IBM Plex Mono', 'Courier New', monospace;
 }
 
 html, body {
   height: 100%;
-  font-family: 'Sora', -apple-system, sans-serif;
+  font-family: var(--sans);
   background: var(--bg);
   color: var(--text);
   -webkit-font-smoothing: antialiased;
 }
 
-#root {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  min-height: 100vh;
-}
+#root { display: flex; flex-direction: column; align-items: center; min-height: 100vh; }
 
-button { cursor: pointer; font-family: 'Sora', sans-serif; }
-input, textarea { font-family: 'Sora', sans-serif; }
+button, input { font-family: var(--sans); }
 
 @keyframes fadeUp {
-  from { opacity: 0; transform: translateY(14px); }
+  from { opacity: 0; transform: translateY(12px); }
   to   { opacity: 1; transform: translateY(0); }
 }
 @keyframes fadeIn {
   from { opacity: 0; }
   to   { opacity: 1; }
 }
-@keyframes checkBounce {
-  0%   { transform: scale(0); opacity: 0; }
-  60%  { transform: scale(1.2); }
-  100% { transform: scale(1);   opacity: 1; }
+@keyframes checkPop {
+  0%   { transform: scale(0) rotate(-10deg); opacity: 0; }
+  65%  { transform: scale(1.15) rotate(2deg); }
+  100% { transform: scale(1) rotate(0deg); opacity: 1; }
 }
 @keyframes confettiFall {
-  0%   { transform: translateY(-10px) rotate(0deg);   opacity: 1; }
-  100% { transform: translateY(110vh) rotate(540deg); opacity: 0; }
+  0%   { transform: translateY(-10px) rotate(0deg) scale(1);  opacity: 1; }
+  80%  { opacity: 0.6; }
+  100% { transform: translateY(115vh) rotate(600deg) scale(0.5); opacity: 0; }
 }
-@keyframes pulse {
-  0%, 100% { opacity: 1; }
-  50%       { opacity: 0.6; }
+@keyframes pulseRing {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(127,119,221,0.35); }
+  50%       { box-shadow: 0 0 0 5px rgba(127,119,221,0); }
 }
-@keyframes slideIn {
-  from { transform: translateX(100%); opacity: 0; }
-  to   { transform: translateX(0);    opacity: 1; }
+@keyframes scanLine {
+  0%   { transform: translateY(-100%); }
+  100% { transform: translateY(400%); }
 }

@@ -1,0 +1,66 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --purple:       #534AB7;
+  --purple-dark:  #3C3489;
+  --purple-deep:  #26215C;
+  --purple-mid:   #7F77DD;
+  --purple-light: #EEEDFE;
+  --purple-100:   #CECBF6;
+  --teal:         #0F6E56;
+  --teal-mid:     #1D9E75;
+  --teal-light:   #E1F5EE;
+  --amber:        #BA7517;
+  --amber-light:  #FAEEDA;
+  --coral:        #D85A30;
+  --text:         #1a1826;
+  --text-muted:   #6B6880;
+  --border:       #E8E6F8;
+  --bg:           #F8F7FC;
+  --white:        #FFFFFF;
+  --success:      #1D9E75;
+}
+
+html, body {
+  height: 100%;
+  font-family: 'Sora', -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+button { cursor: pointer; font-family: 'Sora', sans-serif; }
+input, textarea { font-family: 'Sora', sans-serif; }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes checkBounce {
+  0%   { transform: scale(0); opacity: 0; }
+  60%  { transform: scale(1.2); }
+  100% { transform: scale(1);   opacity: 1; }
+}
+@keyframes confettiFall {
+  0%   { transform: translateY(-10px) rotate(0deg);   opacity: 1; }
+  100% { transform: translateY(110vh) rotate(540deg); opacity: 0; }
+}
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.6; }
+}
+@keyframes slideIn {
+  from { transform: translateX(100%); opacity: 0; }
+  to   { transform: translateX(0);    opacity: 1; }
+}

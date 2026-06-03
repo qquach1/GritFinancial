@@ -165,7 +165,7 @@ function Landing({onStart}) {
             </div>
 
             <h1 style={{fontSize:30,fontWeight:700,color:'var(--text)',lineHeight:1.15,marginBottom:12,letterSpacing:'-0.5px'}}>
-              Build wealth<br/>the hard way.
+              Build wealth<br/>the right way.
             </h1>
             <p style={{fontSize:13,fontWeight:300,color:'var(--text2)',lineHeight:1.65,marginBottom:24}}>
               Earn real cash for building healthy financial habits. Save, build credit, invest — one mission at a time.

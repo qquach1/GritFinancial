@@ -187,7 +187,7 @@ function Landing({ onStart }) {
               Build wealth<br/>the hard way.
             </h1>
             <p style={{ fontSize:14, fontWeight:300, color:'rgba(255,255,255,0.78)', lineHeight:1.65, marginBottom:26 }}>
-              Earn real cash rewards for building healthy financial habits. Save, build credit, invest — one mission at a time.
+              Earn real cash rewards for building healthy financial habits. Save, build credit, invest - one mission at a time.
             </p>
             {joined
               ? <div style={{ display:'flex', alignItems:'center', gap:8, background:'rgba(255,255,255,0.15)', borderRadius:10, padding:'11px 14px', fontSize:13, color:'white' }}>
@@ -214,7 +214,7 @@ function Landing({ onStart }) {
 
           <div style={{ flex:1 }}>
             {[
-              { icon:'🎯', title:'Pick a mission', body:'Save an emergency fund, build credit, or start investing — whatever matters most to you right now.' },
+              { icon:'🎯', title:'Pick a mission', body:'Save an emergency fund, build credit, or start investing whatever matters most to you right now.' },
               { icon:'📈', title:'Track your progress', body:'Log deposits, watch your progress bar move, and hit checkpoints that keep you motivated.' },
               { icon:'💰', title:'Earn real cash',     body:'Every milestone you hit unlocks a real cash reward deposited straight to your account.' },
             ].map((item, i) => (
